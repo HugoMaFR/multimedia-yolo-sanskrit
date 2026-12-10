@@ -1,0 +1,112 @@
+==============================
+# MANIFESTE 3IF DU MANUSCRIT
+==============================
+https://iiif.bodleian.ox.ac.uk/iiif/manifest/a575919e-b574-4b22-bd4d-cb14162967d6.json
+
+==============================
+# LIENS 3IF DES 20 IMAGES
+==============================
+['https://iiif.bodleian.ox.ac.uk/iiif/image/8701d9e6-e01f-48d6-8a2c-80359c7ca9cc/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/c6425604-113b-436d-9acf-db6d3fadc485/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/e292347e-b3ae-4c01-a26a-6b78e1ab58a2/full/max/0/default.jpg',   'https://iiif.bodleian.ox.ac.uk/iiif/image/29556d72-466d-4436-87a1-2679d4b0c068/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/591fc556-c6f9-4b91-95ac-dea9f0b55ef0/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/81741092-7ad6-40ba-bb15-32f9dbf74523/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/720bd98f-e18a-4879-9743-5c3a665ff1ef/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/d9e1736e-b2b7-4f39-b790-a42afdefd6b4/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/2f8b33d0-13f6-4613-b7fd-e23fd8d92bd3/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/60ce38a3-f2e3-4853-84ef-f29d57c3bb78/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/dd44378d-914a-4f98-b22a-180884c1ce0b/full/max/0/default.jpg', 'https://iiif.bodleian.ox.ac.uk/iiif/image/3c331654-67a7-4239-8a51-3da37043ed3e/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/17290da5-caa6-4637-9d3b-019ed5b4aa81/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/2e72eb85-6d98-4604-a3f1-b8c6d92a1118/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/4538409f-1f23-4561-ba90-3b04591e0860/full/max/0/default.jpg',
+ 'https://iiif.bodleian.ox.ac.uk/iiif/image/aa2325fa-6b84-4726-b6a7-a0d828febcf8/full/max/0/default.jpg']
+
+==============================
+# LIENS 3IF DES RECONNAISSANCES YOLO
+==============================
+(modifier default en gray au besoin)
+https://iiif.bodleian.ox.ac.uk/iiif/image/8701d9e6-e01f-48d6-8a2c-80359c7ca9cc/pct:66.14,44.40,18.27,30.83/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/8701d9e6-e01f-48d6-8a2c-80359c7ca9cc/pct:46.55,42.08,16.88,34.23/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/8701d9e6-e01f-48d6-8a2c-80359c7ca9cc/pct:21.18,56.29,17.77,6.19/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/c6425604-113b-436d-9acf-db6d3fadc485/pct:42.39,39.56,25.32,28.19/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/c6425604-113b-436d-9acf-db6d3fadc485/pct:12.46,36.30,29.56,31.78/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:44.97,59.70,11.04,13.23/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:18.05,63.15,9.89,14.53/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:64.93,63.78,9.23,13.37/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:39.14,58.55,6.44,11.80/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:54.09,59.73,11.46,14.26/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:26.66,61.19,7.73,12.51/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/f962aae2-65db-4688-991e-d9a44ca7c556/pct:32.07,58.95,6.25,13.28/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/e292347e-b3ae-4c01-a26a-6b78e1ab58a2/pct:29.26,51.59,19.08,22.77/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/e292347e-b3ae-4c01-a26a-6b78e1ab58a2/pct:49.87,34.87,19.96,23.40/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/29556d72-466d-4436-87a1-2679d4b0c068/pct:45.49,47.28,45.02,25.62/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/29556d72-466d-4436-87a1-2679d4b0c068/pct:50.33,27.19,29.89,18.18/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/29556d72-466d-4436-87a1-2679d4b0c068/pct:38.75,29.11,33.54,19.43/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/29556d72-466d-4436-87a1-2679d4b0c068/pct:21.80,26.91,32.75,21.30/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/591fc556-c6f9-4b91-95ac-dea9f0b55ef0/pct:7.59,46.79,43.65,30.37/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/591fc556-c6f9-4b91-95ac-dea9f0b55ef0/pct:39.45,51.67,39.25,25.33/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/81741092-7ad6-40ba-bb15-32f9dbf74523/pct:28.75,36.12,48.25,28.11/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/720bd98f-e18a-4879-9743-5c3a665ff1ef/pct:35.88,55.50,30.29,16.06/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/d9e1736e-b2b7-4f39-b790-a42afdefd6b4/pct:62.60,50.33,29.98,22.06/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/d9e1736e-b2b7-4f39-b790-a42afdefd6b4/pct:95.99,49.64,4.01,18.68/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/d9e1736e-b2b7-4f39-b790-a42afdefd6b4/pct:22.23,43.02,57.84,28.04/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/2f8b33d0-13f6-4613-b7fd-e23fd8d92bd3/pct:44.83,28.13,12.70,10.33/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/2f8b33d0-13f6-4613-b7fd-e23fd8d92bd3/pct:19.35,39.87,11.83,13.70/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/60ce38a3-f2e3-4853-84ef-f29d57c3bb78/pct:23.72,62.48,43.34,21.18/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/60ce38a3-f2e3-4853-84ef-f29d57c3bb78/pct:21.07,20.72,43.35,20.15/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/60ce38a3-f2e3-4853-84ef-f29d57c3bb78/pct:0.00,3.42,92.84,96.10/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:56.11,34.85,34.52,16.88/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:24.46,35.99,31.70,13.42/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:55.18,63.02,13.83,13.98/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:71.57,63.72,16.75,14.26/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:21.74,61.90,30.10,13.87/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:66.04,29.56,16.74,11.72/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:36.74,30.80,14.95,11.12/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/0a7e7dcc-d028-4776-aec2-0c2b0ea7696d/pct:66.36,54.96,18.00,11.63/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/dd44378d-914a-4f98-b22a-180884c1ce0b/pct:45.07,56.19,34.37,15.07/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/dd44378d-914a-4f98-b22a-180884c1ce0b/pct:59.57,43.08,30.40,27.54/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/dd44378d-914a-4f98-b22a-180884c1ce0b/pct:13.84,4.17,83.43,94.64/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/dd44378d-914a-4f98-b22a-180884c1ce0b/pct:47.44,42.78,21.48,14.67/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/3c331654-67a7-4239-8a51-3da37043ed3e/pct:59.51,36.00,31.59,14.85/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/3c331654-67a7-4239-8a51-3da37043ed3e/pct:65.67,53.54,13.80,20.36/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/3c331654-67a7-4239-8a51-3da37043ed3e/pct:50.81,32.13,10.94,20.42/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/3c331654-67a7-4239-8a51-3da37043ed3e/pct:52.27,54.36,14.95,19.87/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/3c331654-67a7-4239-8a51-3da37043ed3e/pct:77.76,53.25,10.01,20.75/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/17290da5-caa6-4637-9d3b-019ed5b4aa81/pct:45.98,53.57,24.66,16.12/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/17290da5-caa6-4637-9d3b-019ed5b4aa81/pct:0.00,4.69,85.88,88.77/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/17290da5-caa6-4637-9d3b-019ed5b4aa81/pct:25.25,47.97,25.72,21.15/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/17290da5-caa6-4637-9d3b-019ed5b4aa81/pct:55.84,38.92,15.67,19.70/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:46.59,59.23,31.13,14.40/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:6.91,25.59,21.74,16.44/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:57.97,47.58,21.09,10.41/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:8.37,63.90,20.56,10.21/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:27.80,27.08,26.50,14.51/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:11.61,43.23,27.25,11.62/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/25ee4299-be95-4d5c-9900-d60b79fa93de/pct:0.00,3.20,87.36,85.08/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:46.29,43.61,22.75,12.00/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:22.71,28.92,24.22,11.36/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:6.22,2.54,93.78,89.49/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:72.37,64.23,21.21,9.97/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:22.00,47.79,4.11,7.76/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:25.94,48.10,5.09,7.32/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:34.16,47.44,5.02,7.46/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:30.91,47.80,3.42,7.47/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:65.08,30.80,22.73,6.06/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:45.07,47.79,6.67,7.96/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:49.40,61.47,8.80,4.62/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:22.52,66.48,5.64,7.54/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/ea609553-c3fe-4858-a54c-223e58e453bd/pct:58.77,62.43,8.17,4.56/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/2e72eb85-6d98-4604-a3f1-b8c6d92a1118/pct:10.30,38.00,68.81,34.94/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/4538409f-1f23-4561-ba90-3b04591e0860/pct:47.69,60.63,21.09,13.29/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/4538409f-1f23-4561-ba90-3b04591e0860/pct:23.27,61.63,25.16,12.43/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/4538409f-1f23-4561-ba90-3b04591e0860/pct:97.75,56.94,2.25,9.23/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/4538409f-1f23-4561-ba90-3b04591e0860/pct:71.15,63.75,20.25,10.13/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/4538409f-1f23-4561-ba90-3b04591e0860/pct:23.71,31.14,66.83,28.06/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/aa2325fa-6b84-4726-b6a7-a0d828febcf8/pct:36.09,51.08,22.10,25.38/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/aa2325fa-6b84-4726-b6a7-a0d828febcf8/pct:16.95,25.89,34.03,22.74/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/aa2325fa-6b84-4726-b6a7-a0d828febcf8/pct:42.79,24.05,39.65,25.54/max/0/default.jpg
+https://iiif.bodleian.ox.ac.uk/iiif/image/aa2325fa-6b84-4726-b6a7-a0d828febcf8/pct:47.85,39.48,44.18,23.99/max/0/default.jpg

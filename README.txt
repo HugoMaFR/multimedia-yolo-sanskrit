@@ -16,10 +16,13 @@
 ==============================
 # DESCRIPTION DES FICHIERS
 ==============================
+- DONNÉES -> Liens, et images d'évaluations
+
 
 ==============================
 # SOURCES
 ==============================
+- Oxford, Bodleian Library, MS. Ind. Inst. Sansk. 2. pour le manuscrit, le manifeste 3IF et les 21 images.
 - Notesbooks du cours pour la majorité du code réutilisté (import de Yolo, utilisation de Yolo, Parcourir les résultats du modèle, etc)
 - Documentation Yolo pour les appels d'éléments précis (confiance, catégorie de la détection, coordonnées, etc)
 - Forums participatif (comme Stackoverflow) pour trouver des indication et aides sur des soucis précis (tel que le fait de parcourir un manifest json par python)
