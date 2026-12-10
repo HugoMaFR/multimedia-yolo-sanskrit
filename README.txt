@@ -19,6 +19,13 @@
 ==============================
 - DONNÉES -> Liens, et images d'évaluations
 
+==============================
+# RÉUTILISATION
+==============================
+- Faire une copie du collab sur votre Drive (ou sur un EDI)
+- Modifier le lien du manifeste "url = xxx" ligne 12 par celui que vous souhaitez, puis Exécuter le code
+- Lorsque le code s’exécute, dire non aux ID présélectionnés et rentrer vos ID
+
 
 ==============================
 # SOURCES
@@ -28,3 +35,5 @@
 - Documentation Yolo pour les appels d'éléments précis (confiance, catégorie de la détection, coordonnées, etc)
 - Forums participatif (comme Stackoverflow) pour trouver des indication et aides sur des soucis précis (tel que le fait de parcourir un manifest json par python)
 - GEMINI modèle 4 HYDROGEN pour de la recherche de bug et explications lors d'un disfonctionnement, ainsi que quelques bouts de code (comme la conversion de coordonnées Yolo en 3IF)
+
+
