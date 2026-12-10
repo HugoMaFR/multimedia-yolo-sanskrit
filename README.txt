@@ -3,6 +3,7 @@
 ==============================
 
 - Ouvrir le lien Google Collab à https://colab.research.google.com/drive/1CgV-NkXkO2CORUH2-t7Nekb3o-MRMYIy?usp=sharing
+- Se Connecter à une session Collab pour pouvoir faire tourner du code 
 - Faire tourner la première cellule d'import
 - Faire tourner la seconde cellule de code
 - Si l'écran n'est pas descendu jusque l'interface, scroll jusqu'au résultat de l'execution 
